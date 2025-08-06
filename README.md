@@ -23,7 +23,7 @@ Create a powerful WhatsApp chatbot powered by Google's Gemini AI for just $6/mon
 ## 📁 Project Structure
 
 ```
-/whatsapp-python-chatbot/
+/whatsapp-python-ai/
 ├── script.py         # Main Flask application and bot logic
 ├── requirements.txt  # Python dependencies
 ├── .env              # Environment variables (API keys, etc.)
